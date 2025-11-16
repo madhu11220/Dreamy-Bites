@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(250, 166, 180);
+}
+
+h1,h2,h3{
+    padding:5px;
+}
+
+.details{
+    background-color: rgb(246, 213, 218);
+padding:50px;
+
+}
+
+button{
+    background-color: rgb(55, 221, 55);
+    color:black;
+    margin:30px;
+}
